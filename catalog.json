@@ -1,0 +1,464 @@
+{
+  "package_id": "preboot-mcp-customer-skills",
+  "version": "1.0.0",
+  "default_language": "en",
+  "skills": [
+    {
+      "name": "preboot-workspace-check",
+      "title_ar": "فحص الربط وجهوزية المشروع",
+      "title_en": "Workspace check",
+      "description": "Verify a Preboot MCP connection, workspace, channels and capability gaps before setup.",
+      "entry": "skills/preboot-workspace-check/SKILL.md",
+      "references": [
+        "skills/preboot-workspace-check/references/triage.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_channels",
+        "list_teams",
+        "list_integrations",
+        "list_commerce_syncs",
+        "search_capabilities",
+        "get_capability_definition",
+        "get_ai_connection_status",
+        "list_flows",
+        "list_chatbots"
+      ],
+      "starter_prompt_ar": "افحص جاهزية متجري لمسار سلة متروكة ووضح النواقص بدون تعديل.",
+      "starter_prompt_en": "Check whether my store is ready for an abandoned cart flow. List gaps without making changes."
+    },
+    {
+      "name": "preboot-flows-ideas",
+      "title_ar": "تخطيط رحلة العميل",
+      "title_en": "Journey ideas",
+      "description": "Plan store-specific Preboot automation opportunities and priorities without building flows.",
+      "entry": "skills/preboot-flows-ideas/SKILL.md",
+      "references": [
+        "skills/preboot-flows-ideas/references/journey.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_flows",
+        "get_flow",
+        "list_message_templates",
+        "list_channels",
+        "list_commerce_syncs",
+        "search_capabilities",
+        "get_capability_definition"
+      ],
+      "starter_prompt_ar": "رتّب لي خمس فرص مسارات لمتجر مستلزمات منزلية بدون خصومات، خطة فقط.",
+      "starter_prompt_en": "Rank five flow ideas for a home goods store that offers no discounts. Plan only."
+    },
+    {
+      "name": "preboot-ai-agent-ideas",
+      "title_ar": "تحديد مهام المساعد",
+      "title_en": "AI agent ideas",
+      "description": "Identify realistic AI sales and support use cases, evidence, boundaries and priorities before building an agent.",
+      "entry": "skills/preboot-ai-agent-ideas/SKILL.md",
+      "references": [
+        "skills/preboot-ai-agent-ideas/references/plays.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_chatbots",
+        "list_teams",
+        "list_channels",
+        "list_integrations",
+        "search_capabilities",
+        "get_capability_definition",
+        "list_knowledge_bases"
+      ],
+      "starter_prompt_ar": "اقترح مهام لمساعد يبيع ويرد على ما بعد البيع وبيّن شو يحتاج كل سيناريو.",
+      "starter_prompt_en": "Suggest sales and after-sales tasks for my assistant and list what each scenario requires."
+    },
+    {
+      "name": "preboot-flow-builder",
+      "title_ar": "بناء المسارات الآلية",
+      "title_en": "Flow builder",
+      "description": "Build, revise, test or publish Preboot automation graphs, including cart, browse, order options, status and fallback paths.",
+      "entry": "skills/preboot-flow-builder/SKILL.md",
+      "references": [
+        "skills/preboot-flow-builder/references/priority.md",
+        "skills/preboot-flow-builder/references/media.md",
+        "skills/preboot-flow-builder/references/selections.md",
+        "skills/preboot-flow-builder/references/testing.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_flows",
+        "get_flow",
+        "get_authoring_contract",
+        "search_capabilities",
+        "get_capability_definition",
+        "list_channels",
+        "list_message_templates",
+        "get_message_template",
+        "list_customer_fields",
+        "list_teams",
+        "list_salla_order_statuses",
+        "validate_flow",
+        "create_flow",
+        "update_flow_draft",
+        "run_flow_tests",
+        "show_flow_review",
+        "publish_flow",
+        "resume_flow",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "ابنِ مسودة استعادة سلة لغاية خمس صور مع بديل حسب العدد، وامنع التكرار مع الترحيب.",
+      "starter_prompt_en": "Draft a cart recovery flow with up to five images and fallbacks by item count. Prevent duplicates with the welcome flow."
+    },
+    {
+      "name": "preboot-flow-audit",
+      "title_ar": "تدقيق المسارات وتشخيص التشغيل",
+      "title_en": "Flow audit",
+      "description": "Inspect Preboot flow runs, repeated sends, missing actions and live vs draft differences.",
+      "entry": "skills/preboot-flow-audit/SKILL.md",
+      "references": [
+        "skills/preboot-flow-audit/references/cases.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_flows",
+        "get_flow",
+        "list_flow_versions",
+        "list_flow_runs",
+        "inspect_flow_run",
+        "validate_flow",
+        "get_authoring_contract",
+        "search_capabilities",
+        "get_capability_definition",
+        "get_message_template",
+        "get_conversation_timeline",
+        "run_flow_tests"
+      ],
+      "starter_prompt_ar": "ليش وصل تذكيران لنفس العميل اليوم؟ افحص ولا تعدّل.",
+      "starter_prompt_en": "Why did the same customer get two reminders today? Investigate without making changes."
+    },
+    {
+      "name": "preboot-popup",
+      "title_ar": "نافذة الموقع ورحلة واتساب",
+      "title_en": "Website popup",
+      "description": "Review or configure a Preboot website popup and design the triggered WhatsApp follow-up.",
+      "entry": "skills/preboot-popup/SKILL.md",
+      "references": [
+        "skills/preboot-popup/references/routing.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "get_popup_settings",
+        "configure_popup",
+        "list_channels",
+        "list_flows",
+        "get_flow",
+        "search_capabilities",
+        "get_capability_definition",
+        "list_customer_orders",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "راجع نافذة واتساب واقترح استقبالًا حسب آخر طلب بدون تغيير الإعدادات.",
+      "starter_prompt_en": "Review my WhatsApp popup and suggest a greeting based on the last order. Leave settings unchanged."
+    },
+    {
+      "name": "preboot-whatsapp-template-builder",
+      "title_ar": "قوالب واتساب",
+      "title_en": "WhatsApp templates",
+      "description": "Draft, classify, validate, submit or troubleshoot Preboot WhatsApp templates and carousel slots.",
+      "entry": "skills/preboot-whatsapp-template-builder/SKILL.md",
+      "references": [
+        "skills/preboot-whatsapp-template-builder/references/copy.md",
+        "skills/preboot-whatsapp-template-builder/references/bindings.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_channels",
+        "list_message_templates",
+        "get_message_template",
+        "get_template_capabilities",
+        "validate_message_template",
+        "create_message_template",
+        "edit_message_template",
+        "refresh_message_templates",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "اكتب قالب متابعة لطلب دعم مفتوح بالعربي، بدون متغير اسم ولا إرسال.",
+      "starter_prompt_en": "Draft an Arabic follow-up template for an open support ticket. Omit the name variable and do not send it."
+    },
+    {
+      "name": "preboot-campaign-strategist",
+      "title_ar": "حملات واتساب",
+      "title_en": "Campaign planning and delivery",
+      "description": "Plan, preview, launch or inspect a scoped Preboot WhatsApp campaign, audience exclusions, scheduling and outcomes.",
+      "entry": "skills/preboot-campaign-strategist/SKILL.md",
+      "references": [
+        "skills/preboot-campaign-strategist/references/dispatch.md",
+        "skills/preboot-campaign-strategist/references/example.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_channels",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_report",
+        "search_campaign_recipients",
+        "list_message_templates",
+        "get_message_template",
+        "get_customer_audience",
+        "create_customer_audience",
+        "preview_campaign",
+        "get_campaign_preflight",
+        "estimate_campaign_cost",
+        "show_campaign_review",
+        "create_campaign",
+        "cancel_campaign",
+        "reschedule_campaign",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "راجع جمهور الحملة بعد استبعاد كل أرقام الشخص اللي حددته. ورّيني العدد والنص بدون إطلاق.",
+      "starter_prompt_en": "Review the campaign audience after excluding every number for the person I specified. Show the count and copy without launching."
+    },
+    {
+      "name": "preboot-customer-audiences",
+      "title_ar": "العملاء والشرائح والاستيراد",
+      "title_en": "Customers and audiences",
+      "description": "Reconcile contacts, tags, custom fields, CSV imports and fixed audiences within a Preboot workspace.",
+      "entry": "skills/preboot-customer-audiences/SKILL.md",
+      "references": [
+        "skills/preboot-customer-audiences/references/review.md",
+        "skills/preboot-customer-audiences/references/import.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "search_customers",
+        "get_customer",
+        "list_customer_fields",
+        "list_customer_tags",
+        "get_customer_field",
+        "list_customer_audiences",
+        "create_customer_audience",
+        "get_customer_audience",
+        "get_customer_csv",
+        "list_customer_csv_files",
+        "preview_customer_import",
+        "get_customer_import",
+        "import_customers",
+        "change_customer_tag_membership",
+        "change_audience_tag_membership",
+        "get_audience_tag_change",
+        "set_customer_fields",
+        "get_analytics_catalog",
+        "query_analytics",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "قارن ملف الأرقام مع وسم عملائي الحاليين وبيّن الفرق بالاتجاهين من غير استيراد.",
+      "starter_prompt_en": "Compare this file of phone numbers with my existing customer tag. Show differences in both directions without importing."
+    },
+    {
+      "name": "preboot-ecommerce-agent-builder",
+      "title_ar": "بناء المساعد الذكي",
+      "title_en": "AI agent builder",
+      "description": "Design, draft, test and launch a Preboot AI support or sales agent from store policies and live capabilities.",
+      "entry": "skills/preboot-ecommerce-agent-builder/SKILL.md",
+      "references": [
+        "skills/preboot-ecommerce-agent-builder/references/architecture.md",
+        "skills/preboot-ecommerce-agent-builder/references/catalog.md",
+        "skills/preboot-ecommerce-agent-builder/references/orders.md",
+        "skills/preboot-ecommerce-agent-builder/references/handoff.md",
+        "skills/preboot-ecommerce-agent-builder/references/qa.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_chatbots",
+        "get_chatbot",
+        "get_chatbot_authoring_contract",
+        "list_channels",
+        "list_teams",
+        "list_customer_tags",
+        "list_knowledge_bases",
+        "list_integrations",
+        "search_capabilities",
+        "get_capability_definition",
+        "create_chatbot",
+        "update_chatbot_draft",
+        "configure_chatbot_runtime",
+        "run_chatbot_tests",
+        "publish_chatbot",
+        "resume_chatbot",
+        "list_chatbot_versions",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "ابنِ مسودة مساعد للمتجر من سياساتي، واقترح بدائل عند النفاد. بدون تفعيل أو اختبار مدفوع.",
+      "starter_prompt_en": "Draft a store assistant using my policies. Offer alternatives when items sell out. Do not activate it or run paid tests."
+    },
+    {
+      "name": "preboot-agent-troubleshooting",
+      "title_ar": "تشخيص ردود المساعد",
+      "title_en": "Agent troubleshooting",
+      "description": "Trace the source of a specific Preboot chatbot response in a conversation. Investigate wrong answers, handoffs, silence and unexpected closure using recorded turn evidence.",
+      "entry": "skills/preboot-agent-troubleshooting/SKILL.md",
+      "references": [
+        "skills/preboot-agent-troubleshooting/references/evidence.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "find_conversations",
+        "get_conversation_context",
+        "get_conversation_timeline",
+        "list_chatbot_turns",
+        "get_chatbot_turn",
+        "get_chatbot",
+        "list_chatbot_versions",
+        "get_current_inbox_eligibility"
+      ],
+      "starter_prompt_ar": "من وين جاب البوت معلومة الشحن في هذه المحادثة؟ فحص فقط.",
+      "starter_prompt_en": "Where did the bot get that shipping information in this conversation? Investigate only."
+    },
+    {
+      "name": "preboot-knowledge",
+      "title_ar": "إدارة المعرفة والسياسات",
+      "title_en": "Knowledge management",
+      "description": "Maintain Preboot knowledge bases, check store policies for contradictions, draft articles and test document retrieval. For a specific bot reply in a past conversation use agent troubleshooting.",
+      "entry": "skills/preboot-knowledge/SKILL.md",
+      "references": [
+        "skills/preboot-knowledge/references/article.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_knowledge_bases",
+        "get_knowledge_base",
+        "list_knowledge_articles",
+        "get_knowledge_article",
+        "list_knowledge_article_versions",
+        "save_knowledge_article",
+        "publish_knowledge_article",
+        "get_chatbot",
+        "test_chatbot_knowledge",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "دقق سياسة الاستبدال بين الملف والمقالات والإرشادات واعرض التعارضات فقط.",
+      "starter_prompt_en": "Check the exchange policy across my file, articles and instructions. Show conflicts only."
+    },
+    {
+      "name": "preboot-custom-reporting",
+      "title_ar": "التقارير ولوحات البيانات",
+      "title_en": "Reports and dashboards",
+      "description": "Analyze Preboot metrics, define CSAT and response time, build or review saved reports and dashboards.",
+      "entry": "skills/preboot-custom-reporting/SKILL.md",
+      "references": [
+        "skills/preboot-custom-reporting/references/metrics.md",
+        "skills/preboot-custom-reporting/references/query.md",
+        "skills/preboot-custom-reporting/references/fixture.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "get_analytics_catalog",
+        "get_log_catalog",
+        "query_analytics",
+        "get_report_authoring_contract",
+        "list_report_dashboards",
+        "get_report_dashboard",
+        "list_reports",
+        "get_report",
+        "get_report_edit_context",
+        "list_report_input_options",
+        "create_report",
+        "create_report_dashboard",
+        "update_report",
+        "update_report_dashboard",
+        "run_report",
+        "get_campaign_report",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "احسب آخر تقييم صالح لكل جلسة خلال آخر ٣٠ يومًا بتوقيت المشروع لكل القنوات، ونسبة الإيجابي من المقيمين، بدون حفظ.",
+      "starter_prompt_en": "Use the last valid rating per session over the last 30 days in the project time zone across all channels. Show the positive share of rated sessions without saving."
+    },
+    {
+      "name": "preboot-commerce-diagnostics",
+      "title_ar": "فحص المتجر والطلبات",
+      "title_en": "Commerce diagnostics",
+      "description": "Diagnose Preboot integrations, sync and provider order or product evidence for Salla, Shopify and discovered platforms.",
+      "entry": "skills/preboot-commerce-diagnostics/SKILL.md",
+      "references": [
+        "skills/preboot-commerce-diagnostics/references/providers.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "list_commerce_syncs",
+        "list_integrations",
+        "list_channels",
+        "search_capabilities",
+        "get_capability_definition",
+        "search_salla_products",
+        "get_salla_order",
+        "get_shopify_order",
+        "list_customer_orders",
+        "list_salla_order_statuses"
+      ],
+      "starter_prompt_ar": "فحص فقط، هل التكامل يعمل أم أن المزامنة قديمة؟",
+      "starter_prompt_en": "Is the store integration working or is the sync out of date? Check only."
+    },
+    {
+      "name": "preboot-inbox-operations",
+      "title_ar": "الصندوق والفرق والتحويل",
+      "title_en": "Inbox and team operations",
+      "description": "Diagnose Preboot team routing, channel eligibility, inbox capacity and notifications, or apply scoped team changes.",
+      "entry": "skills/preboot-inbox-operations/SKILL.md",
+      "references": [
+        "skills/preboot-inbox-operations/references/matrix.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "find_conversations",
+        "get_conversation_context",
+        "get_current_inbox_eligibility",
+        "get_conversation_timeline",
+        "list_teams",
+        "list_channels",
+        "list_project_members",
+        "get_member_assignment_settings",
+        "get_inbox_team_permissions",
+        "get_member_availability",
+        "configure_team",
+        "configure_inbox_team_permissions",
+        "configure_member_assignment",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "افحص ليش المحادثة راحت للفريق الافتراضي بدل فريق الطلبات، بدون تغيير.",
+      "starter_prompt_en": "Why did this conversation go to the default team instead of the orders team? Investigate without making changes."
+    },
+    {
+      "name": "preboot-csat",
+      "title_ar": "استبيان رضا العملاء",
+      "title_en": "CSAT survey settings",
+      "description": "Review or configure the live Preboot customer satisfaction survey, copy and timing. For score analysis use reporting.",
+      "entry": "skills/preboot-csat/SKILL.md",
+      "references": [
+        "skills/preboot-csat/references/survey.md"
+      ],
+      "tools_by_task": [
+        "list_projects",
+        "get_connection_context",
+        "get_csat_settings",
+        "configure_csat_survey",
+        "get_operation"
+      ],
+      "starter_prompt_ar": "اقترح سؤال تقييم للمحادثة وراجع التوقيت الحالي بدون تفعيل.",
+      "starter_prompt_en": "Suggest a conversation survey question and review the current timing without enabling the survey."
+    }
+  ]
+}

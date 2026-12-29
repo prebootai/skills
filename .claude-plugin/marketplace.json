@@ -1,0 +1,16 @@
+{
+  "name": "preboot",
+  "owner": {
+    "name": "Preboot",
+    "url": "https://preboot.ai"
+  },
+  "metadata": {
+    "description": "Preboot workflows for WhatsApp, automation and store operations, with the hosted Preboot MCP connection."
+  },
+  "plugins": [
+    {
+      "name": "preboot",
+      "source": "./"
+    }
+  ]
+}

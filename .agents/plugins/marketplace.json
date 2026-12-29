@@ -1,0 +1,20 @@
+{
+  "name": "preboot",
+  "interface": {
+    "displayName": "Preboot"
+  },
+  "plugins": [
+    {
+      "name": "preboot",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

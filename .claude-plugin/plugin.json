@@ -1,0 +1,16 @@
+{
+  "name": "preboot",
+  "version": "1.0.0",
+  "description": "Use Preboot in Arabic or English to plan WhatsApp campaigns, build flows, diagnose chatbot replies and analyze store performance.",
+  "author": {
+    "name": "Preboot",
+    "url": "https://preboot.ai"
+  },
+  "homepage": "https://preboot.ai",
+  "repository": "https://github.com/prebootai/skills",
+  "icon": "./assets/preboot.svg",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://preboot.ai/privacy",
+  "termsOfServiceUrl": "https://preboot.ai/terms"
+}
