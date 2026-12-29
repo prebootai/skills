@@ -7,6 +7,6 @@
 | Missing tool | Check the advertised tools, connection scopes and role. Avoid conclusions about product-wide support. |
 | Integration record exists | Confirm the provider, store and an appropriate authorized live read. |
 | Timeout | Record the time, task and unresolved outcome. Cancellation is unconfirmed. |
-| Silent chatbot | Check the published version, paused state, channel and routing, then historical evidence. |
+| Silent chatbot | Check the published version, paused state, channel and routing. For a specific incident, use a separate troubleshooting request scoped to that conversation. |
 
-When escalating to support, include the affected step, timestamp with UTC offset, sanitized error code and permitted identifier. Omit credentials and chat history.
+When escalating to support, include the affected step, timestamp with UTC offset, sanitized error code and permitted identifier. Omit credential names, raw payloads, sign-in links, callback URLs and chat history.
