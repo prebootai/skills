@@ -4,7 +4,7 @@
 
 Use 16 Preboot workflows in Claude Code or Codex. Each skill has one set of English instructions and asks the assistant to reply in your language. The Preboot plugin includes the skills and a connection to the hosted [Preboot](https://preboot.ai) MCP server. The standalone installer adds only the skills.
 
-**This repository is private.** First make sure Git on this machine has read access to `prebootai/skills`. Your GitHub account controls installation. Your Preboot account controls the projects and actions available to the assistant.
+This repository is public. Anyone can install the skills without a GitHub invitation. To connect your store, sign in to Preboot and choose which projects the assistant can access and what it can do.
 
 ## Install
 
